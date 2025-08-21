@@ -1,0 +1,4 @@
+
+__pycache__/
+# If you later store keys in a file, ignore it:
+.env
